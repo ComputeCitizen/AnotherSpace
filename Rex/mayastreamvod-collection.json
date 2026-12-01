@@ -1,0 +1,16 @@
+{
+  "title": "MayaStreamVod 合集",
+  "description": "哎呀妈呀VOD资源",
+  "icon": "https://assets.vvebo.vip/scripts/icon.png",
+  "widgets": [
+    {
+      "id": "vod_stream_20plus",
+      "title": "MayaStreamVod",
+      "description": "哎呀妈呀VOD资源",
+      "author": "0x7F1D",
+      "version": "1.2.20",
+      "requiredVersion": "0.0.1",
+      "url": "https://raw.githubusercontent.com/ComputeCitizen/AnotherSpace/release/Rex/vodstream.js"
+    }
+  ]
+}
